@@ -29,6 +29,8 @@ var currencyRes = []struct {
 	{regexp.MustCompile(`^T[1-9A-HJ-NP-Za-km-z]{33}$`), "TRX"},
 	{regexp.MustCompile(`^[48][1-9A-HJ-NP-Za-km-z]{94}$`), "XMR"},
 	{regexp.MustCompile(`^r[1-9A-HJ-NP-Za-km-z]{24,34}$`), "XRP"},
+	// Nano: nano_ (or the older xrb_) + 60 characters of its own base32 alphabet.
+	{regexp.MustCompile(`^(?:nano|xrb)_[13][13-9a-km-uw-z]{59}$`), "XNO"},
 }
 
 // guessCurrency is the currency an address shape gives away, "" when

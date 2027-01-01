@@ -84,6 +84,7 @@ func TestDetect(t *testing.T) {
 		{"bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq", "cryptowallet"},
 		{"LVg2kJoFNg45Nbpy53h7Fe1wKyeXVRhMH9", "cryptowallet"},
 		{"TJRabPrwbZy45sbavfcjinPJC18kjpRTv8", "cryptowallet"},
+		{"nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3", "cryptowallet"},
 		{"@alice_99", "username"},
 		{"alice-99", "username"},
 		{"https://example.com", "website"},

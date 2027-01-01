@@ -56,6 +56,7 @@ func TestEveryTypeComputesItsLabel(t *testing.T) {
 		{"breach title wins", "breach", map[string]any{"name": "adobe", "title": "Adobe"}, "Adobe"},
 		{"leak", "leak", map[string]any{"name": "combo"}, "combo"},
 		{"wallet tells its currency", "cryptowallet", map[string]any{"address": "0x52908400098527886E0F7030069857D2E4169EE7"}, "ETH 0x52908400098527886E0F7030069857D2E4169EE7"},
+		{"nano wallet tells its currency", "cryptowallet", map[string]any{"address": "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"}, "XNO nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"},
 		{"wallet with a given currency", "cryptowallet", map[string]any{"address": "unknownshape000000000000000000", "currency": "sol"}, "SOL unknownshape000000000000000000"},
 		{"transaction takes the wallet's currency", "cryptowallettransaction", map[string]any{"hash": "0xabc", "source": map[string]any{"address": "1BoatSLRHtKNngkdXEeobR76b53LETtpyT"}}, "0xabc"},
 		{"gitrepo from url", "gitrepo", map[string]any{"url": "https://github.com/acme/tool.git"}, "acme/tool"},
